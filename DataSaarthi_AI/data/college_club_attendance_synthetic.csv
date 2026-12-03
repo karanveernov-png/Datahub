@@ -1,0 +1,183 @@
+event_id,event_date,club_name,event_type,venue,attendees,feedback_score,campus
+EVT-201,2025-01-01,Debate & Policy Forum,Workshop,Innovation Lab,31.0,4.71,Main Campus
+EVT-202,2025-01-24,Entrepreneurship Cell,Hack Night,Innovation Lab,45.0,4.11,Main Campus
+EVT-203,2025-01-11,Design & UX Guild,Workshop,Seminar Hall 2,43.0,4.9,Main Campus
+EVT-204,2025-01-15,AI & Robotics Society,Talk,Seminar Hall 2,55.0,3.65,Main Campus
+EVT-205,2025-01-09,Photography & Film Club,Workshop,Seminar Hall 2,32.0,4.23,Main Campus
+EVT-206,2025-01-03,Entrepreneurship Cell,Workshop,Seminar Hall 2,41.0,3.79,Main Campus
+EVT-207,2025-01-27,AI & Robotics Society,Workshop,Seminar Hall 2,75.0,4.1,Main Campus
+EVT-208,2025-01-04,AI & Robotics Society,Workshop,Innovation Lab,55.0,4.37,Main Campus
+EVT-209,2025-01-12,Entrepreneurship Cell,Workshop,Seminar Hall 2,50.0,5.0,Main Campus
+EVT-210,2025-01-13,Photography & Film Club,Workshop,Auditorium A,,4.45,Main Campus
+EVT-211,2025-01-14,AI & Robotics Society,Workshop,Auditorium A,69.0,4.23,Main Campus
+EVT-212,2025-01-08,Entrepreneurship Cell,Workshop,Auditorium A,41.0,4.42,Main Campus
+EVT-213,2025-01-17,Design & UX Guild,Workshop,Innovation Lab,47.0,3.76,Main Campus
+EVT-214,2025-01-03,Photography & Film Club,Talk,Innovation Lab,26.0,3.4,Main Campus
+EVT-215,2025-01-16,AI & Robotics Society,Talk,Auditorium A,75.0,,Main Campus
+EVT-216,2025-01-07,Entrepreneurship Cell,Talk,Innovation Lab,50.0,3.29,Main Campus
+EVT-217,2025-01-26,AI & Robotics Society,Talk,Innovation Lab,65.0,3.83,Main Campus
+EVT-218,2025-01-09,AI & Robotics Society,Workshop,Innovation Lab,66.0,4.3,Main Campus
+EVT-219,2025-01-11,Design & UX Guild,Talk,Innovation Lab,57.0,4.16,Main Campus
+EVT-220,2025-01-21,Debate & Policy Forum,Hack Night,Auditorium A,34.0,4.41,Main Campus
+EVT-221,2025-02-16,Entrepreneurship Cell,Workshop,Innovation Lab,47.0,3.89,Main Campus
+EVT-222,2025-02-18,Debate & Policy Forum,Workshop,Innovation Lab,41.0,4.09,Main Campus
+EVT-223,2025-02-14,AI & Robotics Society,Talk,Auditorium A,75.0,4.23,Main Campus
+EVT-224,2025-02-05,Entrepreneurship Cell,Talk,Seminar Hall 2,55.0,3.15,Main Campus
+EVT-225,2025-02-23,Design & UX Guild,Workshop,Auditorium A,53.0,3.31,Main Campus
+EVT-226,2025-02-13,AI & Robotics Society,Hack Night,Auditorium A,64.0,4.16,Main Campus
+EVT-227,2025-02-08,Design & UX Guild,Talk,Innovation Lab,57.0,4.33,Main Campus
+EVT-228,2025-02-12,Photography & Film Club,Hack Night,Innovation Lab,39.0,4.21,Main Campus
+EVT-229,2025-02-19,Entrepreneurship Cell,Workshop,Innovation Lab,46.0,4.07,Main Campus
+EVT-230,2025-02-27,AI & Robotics Society,Workshop,Auditorium A,83.0,4.41,Main Campus
+EVT-231,2025-02-03,Open Source Collective,Hack Night,Innovation Lab,48.0,4.97,Main Campus
+EVT-232,2025-02-15,Debate & Policy Forum,Workshop,Innovation Lab,37.0,4.66,Main Campus
+EVT-233,2025-02-25,Photography & Film Club,Workshop,Auditorium A,29.0,4.08,Main Campus
+EVT-234,2025-02-07,Open Source Collective,Talk,Auditorium A,45.0,4.11,Main Campus
+EVT-235,2025-02-15,Open Source Collective,Workshop,Innovation Lab,,3.39,Main Campus
+EVT-236,2025-02-25,Design & UX Guild,Workshop,Auditorium A,50.0,3.9,Main Campus
+EVT-237,2025-02-08,AI & Robotics Society,Workshop,Innovation Lab,62.0,5.0,Main Campus
+EVT-238,2025-02-18,Entrepreneurship Cell,Workshop,Auditorium A,56.0,4.29,Main Campus
+EVT-239,2025-02-02,AI & Robotics Society,Workshop,Innovation Lab,70.0,3.97,Main Campus
+EVT-240,2025-02-15,Debate & Policy Forum,Workshop,Seminar Hall 2,42.0,4.07,Main Campus
+EVT-241,2025-03-05,AI & Robotics Society,Workshop,Auditorium A,92.0,4.32,Main Campus
+EVT-242,2025-03-15,Open Source Collective,Talk,Innovation Lab,54.0,4.72,Main Campus
+EVT-243,2025-03-24,AI & Robotics Society,Talk,Auditorium A,66.0,,Main Campus
+EVT-244,2025-03-03,AI & Robotics Society,Talk,Seminar Hall 2,86.0,4.75,Main Campus
+EVT-245,2025-03-21,Open Source Collective,Workshop,Auditorium A,46.0,4.19,Main Campus
+EVT-246,2025-03-14,Design & UX Guild,Talk,Seminar Hall 2,57.0,3.92,Main Campus
+EVT-247,2025-03-27,Entrepreneurship Cell,Talk,Innovation Lab,50.0,4.42,Main Campus
+EVT-248,2025-03-04,AI & Robotics Society,Workshop,Innovation Lab,88.0,4.44,Main Campus
+EVT-249,2025-03-19,Photography & Film Club,Workshop,Seminar Hall 2,38.0,4.36,Main Campus
+EVT-250,2025-03-25,Design & UX Guild,Hack Night,Auditorium A,69.0,3.37,Main Campus
+EVT-251,2025-03-26,AI & Robotics Society,Hack Night,Auditorium A,77.0,4.56,Main Campus
+EVT-252,2025-03-10,Photography & Film Club,Hack Night,Innovation Lab,36.0,4.01,Main Campus
+EVT-253,2025-03-19,Design & UX Guild,Workshop,Auditorium A,-12.0,4.01,Main Campus
+EVT-254,2025-03-05,Open Source Collective,Hack Night,Innovation Lab,45.0,3.76,Main Campus
+EVT-255,2025-03-18,Open Source Collective,Talk,Auditorium A,55.0,4.55,Main Campus
+EVT-256,2025-03-20,Design & UX Guild,Hack Night,Innovation Lab,55.0,3.73,Main Campus
+EVT-257,2025-03-06,Open Source Collective,Workshop,Auditorium A,47.0,3.84,Main Campus
+EVT-258,2025-03-10,Debate & Policy Forum,Workshop,Seminar Hall 2,47.0,3.68,Main Campus
+EVT-259,2025-03-10,AI & Robotics Society,Talk,Innovation Lab,67.0,3.76,Main Campus
+EVT-260,2025-03-17,AI & Robotics Society,Workshop,Auditorium A,79.0,3.94,Main Campus
+EVT-261,2025-04-24,Open Source Collective,Talk,Seminar Hall 2,45.0,4.05,Main Campus
+EVT-262,2025-04-23,Design & UX Guild,Workshop,Innovation Lab,63.0,4.61,Main Campus
+EVT-263,2025-04-25,Entrepreneurship Cell,Talk,Seminar Hall 2,56.0,3.83,Main Campus
+EVT-264,2025-04-12,Design & UX Guild,Talk,Innovation Lab,65.0,4.26,Main Campus
+EVT-265,2025-04-01,Entrepreneurship Cell,Workshop,Innovation Lab,47.0,3.95,Main Campus
+EVT-266,2025-04-02,Design & UX Guild,Talk,Seminar Hall 2,62.0,4.2,Main Campus
+EVT-267,2025-04-05,Open Source Collective,Workshop,Seminar Hall 2,51.0,4.15,Main Campus
+EVT-268,2025-04-12,Design & UX Guild,Talk,Auditorium A,,4.25,Main Campus
+EVT-269,2025-04-18,AI & Robotics Society,Workshop,Auditorium A,71.0,3.58,Main Campus
+EVT-270,2025-04-17,Entrepreneurship Cell,Hack Night,Innovation Lab,47.0,4.23,Main Campus
+EVT-271,2025-04-24,AI & Robotics Society,Hack Night,Seminar Hall 2,68.0,4.12,Main Campus
+EVT-272,2025-04-02,Debate & Policy Forum,Workshop,Innovation Lab,44.0,4.52,Main Campus
+EVT-273,2025-04-05,Entrepreneurship Cell,Workshop,Auditorium A,42.0,3.96,Main Campus
+EVT-274,2025-04-19,Photography & Film Club,Talk,Innovation Lab,32.0,4.98,Main Campus
+EVT-275,2025-04-20,AI & Robotics Society,Workshop,Innovation Lab,78.0,4.63,Main Campus
+EVT-276,2025-04-18,Photography & Film Club,Workshop,Auditorium A,30.0,3.84,Main Campus
+EVT-277,2025-04-20,Design & UX Guild,Hack Night,Innovation Lab,55.0,3.95,Main Campus
+EVT-278,2025-04-08,Open Source Collective,Workshop,Auditorium A,42.0,,Main Campus
+EVT-279,2025-04-08,Entrepreneurship Cell,Talk,Auditorium A,49.0,4.63,Main Campus
+EVT-280,2025-04-09,Debate & Policy Forum,Talk,Seminar Hall 2,42.0,3.46,Main Campus
+EVT-281,2025-05-05,Design & UX Guild,Talk,Auditorium A,32.0,4.33,Main Campus
+EVT-282,2025-05-12,Photography & Film Club,Hack Night,Innovation Lab,21.0,4.49,Main Campus
+EVT-283,2025-05-23,AI & Robotics Society,Workshop,Seminar Hall 2,42.0,4.03,Main Campus
+EVT-284,2025-05-14,Open Source Collective,Talk,Innovation Lab,30.0,3.57,Main Campus
+EVT-285,2025-05-21,Entrepreneurship Cell,Hack Night,Auditorium A,32.0,3.24,Main Campus
+EVT-286,2025-05-03,Entrepreneurship Cell,Workshop,Innovation Lab,32.0,4.9,Main Campus
+EVT-287,2025-05-12,Design & UX Guild,Workshop,Auditorium A,33.0,4.11,Main Campus
+EVT-288,2025-05-03,Open Source Collective,Talk,Innovation Lab,25.0,4.3,Main Campus
+EVT-289,2025-05-19,AI & Robotics Society,Workshop,Innovation Lab,51.0,3.65,Main Campus
+EVT-290,2025-05-25,AI & Robotics Society,Talk,Seminar Hall 2,50.0,3.77,Main Campus
+EVT-291,2025-05-21,AI & Robotics Society,Workshop,Seminar Hall 2,44.0,4.0,Main Campus
+EVT-292,2025-05-01,AI & Robotics Society,Hack Night,Auditorium A,40.0,4.39,Main Campus
+EVT-293,2025-05-06,Debate & Policy Forum,Talk,Auditorium A,24.0,4.99,Main Campus
+EVT-294,2025-05-27,Design & UX Guild,Workshop,Innovation Lab,35.0,5.0,Main Campus
+EVT-295,2025-05-04,Design & UX Guild,Talk,Innovation Lab,30.0,3.74,Main Campus
+EVT-296,2025-05-23,Design & UX Guild,Workshop,Seminar Hall 2,33.0,3.77,Main Campus
+EVT-297,2025-05-09,Photography & Film Club,Hack Night,Innovation Lab,21.0,4.47,Main Campus
+EVT-298,2025-05-17,Photography & Film Club,Talk,Innovation Lab,22.0,4.22,Main Campus
+EVT-299,2025-05-19,Debate & Policy Forum,Talk,Innovation Lab,,3.9,Main Campus
+EVT-300,2025-05-25,Entrepreneurship Cell,Workshop,Seminar Hall 2,29.0,3.83,Main Campus
+EVT-301,2025-08-17,Entrepreneurship Cell,Workshop,Innovation Lab,51.0,4.28,Main Campus
+EVT-302,2025-08-27,Entrepreneurship Cell,Workshop,Auditorium A,52.0,4.96,Main Campus
+EVT-303,2025-08-08,Design & UX Guild,Talk,Innovation Lab,63.0,4.48,Main Campus
+EVT-304,2025-08-01,AI & Robotics Society,Workshop,Auditorium A,93.0,3.91,Main Campus
+EVT-305,2025-08-10,Debate & Policy Forum,Talk,Auditorium A,49.0,3.91,Main Campus
+EVT-306,2025-08-20,Design & UX Guild,Workshop,Seminar Hall 2,57.0,4.05,Main Campus
+EVT-307,2025-08-27,Photography & Film Club,Workshop,Seminar Hall 2,33.0,4.49,Main Campus
+EVT-308,2025-08-15,Design & UX Guild,Workshop,Innovation Lab,50.0,4.56,Main Campus
+EVT-309,2025-08-15,Debate & Policy Forum,Workshop,Auditorium A,40.0,4.11,Main Campus
+EVT-310,2025-08-22,Entrepreneurship Cell,Workshop,Innovation Lab,47.0,3.96,Main Campus
+EVT-311,2025-08-20,AI & Robotics Society,Workshop,Auditorium A,67.0,3.74,Main Campus
+EVT-312,2025-08-03,Debate & Policy Forum,Talk,Seminar Hall 2,46.0,,Main Campus
+EVT-313,2025-08-19,Entrepreneurship Cell,Talk,Innovation Lab,55.0,3.54,Main Campus
+EVT-314,2025-08-21,Debate & Policy Forum,Workshop,Seminar Hall 2,38.0,3.5,Main Campus
+EVT-315,2025-08-19,Open Source Collective,Workshop,Auditorium A,55.0,4.64,Main Campus
+EVT-316,2025-08-24,Design & UX Guild,Hack Night,Seminar Hall 2,58.0,4.34,Main Campus
+EVT-317,2025-08-09,Open Source Collective,Workshop,Auditorium A,47.0,4.26,Main Campus
+EVT-318,2025-08-11,Design & UX Guild,Workshop,Auditorium A,63.0,4.07,Main Campus
+EVT-319,2025-08-07,Debate & Policy Forum,Talk,Seminar Hall 2,47.0,3.81,Main Campus
+EVT-320,2025-08-12,Entrepreneurship Cell,Workshop,Seminar Hall 2,45.0,4.77,Main Campus
+EVT-321,2025-09-16,Debate & Policy Forum,Hack Night,Seminar Hall 2,39.0,3.94,Main Campus
+EVT-322,2025-09-22,Design & UX Guild,Workshop,Seminar Hall 2,74.0,4.06,Main Campus
+EVT-323,2025-09-11,AI & Robotics Society,Talk,Auditorium A,83.0,3.79,Main Campus
+EVT-324,2025-09-09,Open Source Collective,Talk,Auditorium A,43.0,4.82,Main Campus
+EVT-325,2025-09-07,Open Source Collective,Talk,Innovation Lab,51.0,4.27,Main Campus
+EVT-326,2025-09-22,AI & Robotics Society,Talk,Auditorium A,78.0,4.21,Main Campus
+EVT-327,2025-09-11,Photography & Film Club,Workshop,Auditorium A,44.0,4.49,Main Campus
+EVT-328,2025-09-03,Design & UX Guild,Workshop,Innovation Lab,54.0,4.46,Main Campus
+EVT-329,2025-09-17,AI & Robotics Society,Talk,Seminar Hall 2,77.0,4.4,Main Campus
+EVT-330,2025-09-22,AI & Robotics Society,Hack Night,Innovation Lab,,4.32,Main Campus
+EVT-331,2025-09-10,Design & UX Guild,Hack Night,Auditorium A,63.0,4.94,Main Campus
+EVT-332,2025-09-23,Open Source Collective,Workshop,Innovation Lab,61.0,3.42,Main Campus
+EVT-333,2025-09-26,Open Source Collective,Talk,Auditorium A,52.0,4.03,Main Campus
+EVT-334,2025-09-22,Entrepreneurship Cell,Workshop,Seminar Hall 2,60.0,3.71,Main Campus
+EVT-335,2025-09-12,Entrepreneurship Cell,Workshop,Innovation Lab,53.0,4.5,Main Campus
+EVT-336,2025-09-13,AI & Robotics Society,Workshop,Innovation Lab,84.0,5.0,Main Campus
+EVT-337,2025-09-22,Entrepreneurship Cell,Talk,Auditorium A,51.0,4.12,Main Campus
+EVT-338,2025-09-08,AI & Robotics Society,Hack Night,Seminar Hall 2,96.0,4.33,Main Campus
+EVT-339,2025-09-23,Debate & Policy Forum,Hack Night,Auditorium A,48.0,3.55,Main Campus
+EVT-340,2025-09-17,Debate & Policy Forum,Hack Night,Auditorium A,48.0,4.48,Main Campus
+EVT-341,2025-10-07,AI & Robotics Society,Talk,Auditorium A,76.0,4.04,Main Campus
+EVT-342,2025-10-04,AI & Robotics Society,Talk,Auditorium A,90.0,4.17,Main Campus
+EVT-343,2025-10-27,Entrepreneurship Cell,Workshop,Auditorium A,49.0,4.29,Main Campus
+EVT-344,2025-10-17,Open Source Collective,Hack Night,Auditorium A,45.0,4.2,Main Campus
+EVT-345,2025-10-15,AI & Robotics Society,Hack Night,Auditorium A,78.0,3.74,Main Campus
+EVT-346,2025-10-21,Photography & Film Club,Talk,Seminar Hall 2,49.0,,Main Campus
+EVT-347,2025-10-03,Entrepreneurship Cell,Hack Night,Seminar Hall 2,50.0,4.55,Main Campus
+EVT-348,2025-10-04,Entrepreneurship Cell,Talk,Innovation Lab,63.0,4.22,Main Campus
+EVT-349,2025-10-18,Entrepreneurship Cell,Workshop,Auditorium A,64.0,4.38,Main Campus
+EVT-350,2025-10-13,AI & Robotics Society,Workshop,Seminar Hall 2,95.0,4.8,Main Campus
+EVT-351,2025-10-01,Entrepreneurship Cell,Workshop,Seminar Hall 2,67.0,4.72,Main Campus
+EVT-352,2025-10-19,Photography & Film Club,Talk,Auditorium A,38.0,3.59,Main Campus
+EVT-353,2025-10-22,Entrepreneurship Cell,Talk,Auditorium A,49.0,3.91,Main Campus
+EVT-354,2025-10-15,Debate & Policy Forum,Workshop,Auditorium A,45.0,4.0,Main Campus
+EVT-355,2025-10-19,Open Source Collective,Talk,Auditorium A,46.0,4.28,Main Campus
+EVT-356,2025-10-04,Entrepreneurship Cell,Talk,Innovation Lab,67.0,4.09,Main Campus
+EVT-357,2025-10-15,Design & UX Guild,Workshop,Auditorium A,65.0,4.48,Main Campus
+EVT-358,2025-10-20,AI & Robotics Society,Talk,Innovation Lab,89.0,3.76,Main Campus
+EVT-359,2025-10-15,Design & UX Guild,Workshop,Innovation Lab,73.0,3.46,Main Campus
+EVT-360,2025-10-05,AI & Robotics Society,Hack Night,Innovation Lab,75.0,4.9,Main Campus
+EVT-361,2025-11-16,Design & UX Guild,Talk,Innovation Lab,65.0,5.0,Main Campus
+EVT-362,2025-11-18,Design & UX Guild,Workshop,Auditorium A,,2.89,Main Campus
+EVT-363,2025-11-12,Open Source Collective,Workshop,Seminar Hall 2,48.0,4.19,Main Campus
+EVT-364,2025-11-08,Design & UX Guild,Talk,Seminar Hall 2,62.0,4.38,Main Campus
+EVT-365,2025-11-18,Open Source Collective,Hack Night,Auditorium A,61.0,4.15,Main Campus
+EVT-366,2025-11-17,Open Source Collective,Workshop,Innovation Lab,52.0,4.49,Main Campus
+EVT-367,2025-11-25,Design & UX Guild,Workshop,Auditorium A,61.0,3.55,Main Campus
+EVT-368,2025-11-12,Entrepreneurship Cell,Hack Night,Innovation Lab,67.0,3.53,Main Campus
+EVT-369,2025-11-12,Design & UX Guild,Hack Night,Innovation Lab,76.0,4.43,Main Campus
+EVT-370,2025-11-25,Photography & Film Club,Talk,Auditorium A,40.0,4.89,Main Campus
+EVT-371,2025-11-17,AI & Robotics Society,Talk,Innovation Lab,99.0,,Main Campus
+EVT-372,2025-11-24,Open Source Collective,Talk,Innovation Lab,59.0,5.0,Main Campus
+EVT-373,2025-11-08,Debate & Policy Forum,Workshop,Innovation Lab,50.0,4.48,Main Campus
+EVT-374,2025-11-01,Photography & Film Club,Talk,Innovation Lab,37.0,3.82,Main Campus
+EVT-375,2025-11-15,AI & Robotics Society,Hack Night,Seminar Hall 2,420.0,3.74,Main Campus
+EVT-376,2025-11-20,AI & Robotics Society,Talk,Auditorium A,105.0,4.82,Main Campus
+EVT-377,2025-11-07,Open Source Collective,Workshop,Innovation Lab,53.0,3.58,Main Campus
+EVT-378,2025-11-13,Open Source Collective,Workshop,Auditorium A,60.0,4.73,Main Campus
+EVT-379,2025-11-26,Debate & Policy Forum,Workshop,Auditorium A,42.0,4.03,Main Campus
+EVT-380,2025-11-09,Open Source Collective,Workshop,Seminar Hall 2,47.0,4.61,Main Campus
+EVT-223,2025-02-14,AI & Robotics Society,Talk,Auditorium A,75.0,4.23,Main Campus
+EVT-306,2025-08-20,Design & UX Guild,Workshop,Seminar Hall 2,57.0,4.05,Main Campus
